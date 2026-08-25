@@ -73,6 +73,25 @@
 | [CraftPix](https://craftpix.net/freebies/) | 免费区可商用 | 高质量 2D 素材，免费区持续更新 |
 | [GameArt2D](https://www.gameart2d.com/freebies.html) | CC0 | 2D 游戏美术免费区 |
 
+### ⭐ Kenney 精选素材包（全部 CC0）
+
+| 素材包 | 类别 | 说明 |
+|--------|------|------|
+| [Space Shooter Redux](https://kenney.nl/assets/space-shooter-redux) | 2D | 太空射击素材（295 个文件：飞船/激光/特效） |
+| [UI Pack](https://kenney.nl/assets/ui-pack) | 2D/UI | 通用 UI（430 个文件：按钮/面板/滑条） |
+| [UI Pack - Sci-Fi](https://kenney.nl/assets/ui-pack-sci-fi) | 2D/UI | 科幻风 UI |
+| [Game Icons](https://kenney.nl/assets/game-icons) | 2D/图标 | 通用游戏图标 |
+| [Input Prompts](https://kenney.nl/assets/input-prompts) | 2D/UI | 手柄/键鼠按键提示图（Xbox/PS/Switch/Steam Deck 等） |
+| [Fantasy UI Borders](https://kenney.nl/assets/fantasy-ui-borders) | 2D/UI | 奇幻风 UI 边框 |
+| [Impact Sounds](https://kenney.nl/assets/impact-sounds) | 音频 | 打击/碰撞音效（130 个文件） |
+| [Interface Sounds](https://kenney.nl/assets/interface-sounds) | 音频 | UI 交互音效 |
+| [RPG Audio](https://kenney.nl/assets/rpg-audio) | 音频 | RPG 音效包 |
+| [Casino Audio](https://kenney.nl/assets/casino-audio) | 音频 | 棋牌/赌场音效 |
+| [Sci-fi Sounds](https://kenney.nl/assets/sci-fi-sounds) | 音频 | 科幻音效 |
+| [Kenney Fonts](https://kenney.nl/assets/kenney-fonts) | 字体 | 游戏风格字体集 |
+
+> 📦 也可以下载 [All-in-1 整合包（itch.io）](https://kenney.itch.io/kenney-game-assets-1)，或到 [Kenney 素材总览](https://kenney.nl/assets) 按分类浏览全部 4 万+ 素材。
+
 ---
 
 ## 🖼️ 2D 图片 / 精灵 / 像素画
