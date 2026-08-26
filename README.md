@@ -2,6 +2,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/wanzaixiaoxin/gresource/pulls)
+[![Link Checker](https://github.com/wanzaixiaoxin/gresource/actions/workflows/link-check.yml/badge.svg)](https://github.com/wanzaixiaoxin/gresource/actions/workflows/link-check.yml)
 
 **中文** | [English](README.en.md)
 
@@ -29,15 +30,15 @@
 
 其他优秀的同类索引仓库：
 
-| 仓库 | 说明 |
-|------|------|
-| [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | 经典 awesome 列表，自由/开源游戏开发资源 |
-| [skywind3000/awesome-gamedev](https://github.com/skywind3000/awesome-gamedev) | 游戏开发资源大全（素材、工具、引擎、教程） |
-| [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0) | 专门收集 CC0 免版权素材 |
-| [HotpotDesign/Game-Assets-And-Resources](https://github.com/HotpotDesign/Game-Assets-And-Resources) | 150+ 素材站点整理（免费 + 付费） |
-| [teamgravitydev/gamedev-free-resources](https://github.com/teamgravitydev/gamedev-free-resources) | 完全免费的 2D/3D/音频素材整理 |
-| [ahnerd/creative-commons-game-assets-collection](https://github.com/ahnerd/creative-commons-game-assets-collection) | CC 协议素材站集合 |
-| [butStill/UnityResourceMegaList](https://github.com/butStill/UnityResourceMegaList) | 偏 Unity 的免费资源大列表 |
+| 仓库 | ⭐ Stars | 说明 |
+|------|:---:|------|
+| [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | ![stars](https://img.shields.io/github/stars/Calinou/awesome-gamedev?style=flat&logo=github) | 经典 awesome 列表，自由/开源游戏开发资源 |
+| [skywind3000/awesome-gamedev](https://github.com/skywind3000/awesome-gamedev) | ![stars](https://img.shields.io/github/stars/skywind3000/awesome-gamedev?style=flat&logo=github) | 游戏开发资源大全（素材、工具、引擎、教程） |
+| [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0) | ![stars](https://img.shields.io/github/stars/madjin/awesome-cc0?style=flat&logo=github) | 专门收集 CC0 免版权素材 |
+| [HotpotDesign/Game-Assets-And-Resources](https://github.com/HotpotDesign/Game-Assets-And-Resources) | ![stars](https://img.shields.io/github/stars/HotpotDesign/Game-Assets-And-Resources?style=flat&logo=github) | 150+ 素材站点整理（免费 + 付费） |
+| [teamgravitydev/gamedev-free-resources](https://github.com/teamgravitydev/gamedev-free-resources) | ![stars](https://img.shields.io/github/stars/teamgravitydev/gamedev-free-resources?style=flat&logo=github) | 完全免费的 2D/3D/音频素材整理 |
+| [ahnerd/creative-commons-game-assets-collection](https://github.com/ahnerd/creative-commons-game-assets-collection) | ![stars](https://img.shields.io/github/stars/ahnerd/creative-commons-game-assets-collection?style=flat&logo=github) | CC 协议素材站集合 |
+| [butStill/UnityResourceMegaList](https://github.com/butStill/UnityResourceMegaList) | ![stars](https://img.shields.io/github/stars/butStill/UnityResourceMegaList?style=flat&logo=github) | 偏 Unity 的免费资源大列表 |
 
 ---
 
@@ -47,20 +48,20 @@
 
 ### 搜索 / 索引类
 
-| 项目 | 类型 | 说明 |
-|------|------|------|
-| [sudoriaa/game-asset-finder-mcp](https://github.com/sudoriaa/game-asset-finder-mcp) | MCP | ⭐ 「搜索优先」MCP，聚合多个公开素材源 + 本地素材库，支持中文关键词扩展、许可标注 |
-| [zhsj0089944/roblox-free-assets.skill](https://github.com/zhsj0089944/roblox-free-assets.skill) | Skill | 4176+ 免费商用图标本地索引，搜索→下载→转换全流程，支持中文关键词 |
+| 项目 | ⭐ Stars | 类型 | 说明 |
+|------|:---:|------|------|
+| [sudoriaa/game-asset-finder-mcp](https://github.com/sudoriaa/game-asset-finder-mcp) | ![stars](https://img.shields.io/github/stars/sudoriaa/game-asset-finder-mcp?style=flat&logo=github) | MCP | ⭐ 「搜索优先」MCP，聚合多个公开素材源 + 本地素材库，支持中文关键词扩展、许可标注 |
+| [zhsj0089944/roblox-free-assets.skill](https://github.com/zhsj0089944/roblox-free-assets.skill) | ![stars](https://img.shields.io/github/stars/zhsj0089944/roblox-free-assets.skill?style=flat&logo=github) | Skill | 4176+ 免费商用图标本地索引，搜索→下载→转换全流程，支持中文关键词 |
 
 ### AI 生成类
 
-| 项目 | 类型 | 说明 |
-|------|------|------|
-| [lightblink/cocos-asset-forge-mcp](https://github.com/lightblink/cocos-asset-forge-mcp) | MCP | 🇨🇳 面向 Cocos Creator，生成精灵图/序列帧/瓦片图/UI/音效并自动适配导入 |
-| [Flux159/mcp-game-asset-gen](https://github.com/Flux159/mcp-game-asset-gen) | MCP | 生成角色设定图、像素画（支持透明背景）、贴图、图生 3D（GLB） |
-| [Ludo-AI/ludo-mcp](https://github.com/Ludo-AI/ludo-mcp) | MCP | 商业 API：精灵、3D 模型、骨骼动画、音效、音乐、配音（需 API key） |
-| [ybuild-ai/ai-game-art-pipeline-skill](https://github.com/ybuild-ai/ai-game-art-pipeline-skill) | Skill | 教 Agent 把 AI 图/视频处理成可在游戏运行时使用的素材（去背、帧提取、QA） |
-| [chongdashu/ai-game-spritesheets](https://github.com/chongdashu/ai-game-spritesheets) | 管线 | 用 GPT Image + Seedance 生成一致性角色精灵表/行走循环的 prompt 管线 |
+| 项目 | ⭐ Stars | 类型 | 说明 |
+|------|:---:|------|------|
+| [lightblink/cocos-asset-forge-mcp](https://github.com/lightblink/cocos-asset-forge-mcp) | ![stars](https://img.shields.io/github/stars/lightblink/cocos-asset-forge-mcp?style=flat&logo=github) | MCP | 🇨🇳 面向 Cocos Creator，生成精灵图/序列帧/瓦片图/UI/音效并自动适配导入 |
+| [Flux159/mcp-game-asset-gen](https://github.com/Flux159/mcp-game-asset-gen) | ![stars](https://img.shields.io/github/stars/Flux159/mcp-game-asset-gen?style=flat&logo=github) | MCP | 生成角色设定图、像素画（支持透明背景）、贴图、图生 3D（GLB） |
+| [Ludo-AI/ludo-mcp](https://github.com/Ludo-AI/ludo-mcp) | ![stars](https://img.shields.io/github/stars/Ludo-AI/ludo-mcp?style=flat&logo=github) | MCP | 商业 API：精灵、3D 模型、骨骼动画、音效、音乐、配音（需 API key） |
+| [ybuild-ai/ai-game-art-pipeline-skill](https://github.com/ybuild-ai/ai-game-art-pipeline-skill) | ![stars](https://img.shields.io/github/stars/ybuild-ai/ai-game-art-pipeline-skill?style=flat&logo=github) | Skill | 教 Agent 把 AI 图/视频处理成可在游戏运行时使用的素材（去背、帧提取、QA） |
+| [chongdashu/ai-game-spritesheets](https://github.com/chongdashu/ai-game-spritesheets) | ![stars](https://img.shields.io/github/stars/chongdashu/ai-game-spritesheets?style=flat&logo=github) | 管线 | 用 GPT Image + Seedance 生成一致性角色精灵表/行走循环的 prompt 管线 |
 
 > ⚠️ AI 生成素材的版权归属因平台而异，商用前请确认对应平台的服务条款。
 

@@ -1,0 +1,18 @@
+# lychee 配置文件
+# 文档: https://lychee.cli.rs/guides/config/
+
+# 排除有反爬机制、易产生误报的站点（链接已人工验证有效）
+exclude = [
+    'kenney\.nl',
+    'itch\.io',
+]
+
+# 使用浏览器 UA，减少被误拦的概率
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+
+# 429（限流）视为通过，避免误报
+accept = [200, 201, 202, 203, 204, 301, 302, 307, 308, 429]
+
+max_retries = 3
+timeout = 20
+max_concurrency = 16

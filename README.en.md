@@ -2,6 +2,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/wanzaixiaoxin/gresource/pulls)
+[![Link Checker](https://github.com/wanzaixiaoxin/gresource/actions/workflows/link-check.yml/badge.svg)](https://github.com/wanzaixiaoxin/gresource/actions/workflows/link-check.yml)
 
 [中文](README.md) | **English**
 
@@ -29,15 +30,15 @@ A curated index of **free** game development assets across the internet — imag
 
 Other great curated lists:
 
-| Repository | Description |
-|------------|-------------|
-| [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | Classic awesome list of free/libre game development resources |
-| [skywind3000/awesome-gamedev](https://github.com/skywind3000/awesome-gamedev) | Gamedev resources: assets, tools, engines, tutorials |
-| [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0) | Dedicated to CC0 (public domain) assets |
-| [HotpotDesign/Game-Assets-And-Resources](https://github.com/HotpotDesign/Game-Assets-And-Resources) | 150+ asset sites (free + paid) |
-| [teamgravitydev/gamedev-free-resources](https://github.com/teamgravitydev/gamedev-free-resources) | Completely free 2D/3D/audio assets |
-| [ahnerd/creative-commons-game-assets-collection](https://github.com/ahnerd/creative-commons-game-assets-collection) | Creative Commons asset site collection |
-| [butStill/UnityResourceMegaList](https://github.com/butStill/UnityResourceMegaList) | Unity-focused free resource mega list |
+| Repository | ⭐ Stars | Description |
+|------------|:---:|-------------|
+| [Calinou/awesome-gamedev](https://github.com/Calinou/awesome-gamedev) | ![stars](https://img.shields.io/github/stars/Calinou/awesome-gamedev?style=flat&logo=github) | Classic awesome list of free/libre game development resources |
+| [skywind3000/awesome-gamedev](https://github.com/skywind3000/awesome-gamedev) | ![stars](https://img.shields.io/github/stars/skywind3000/awesome-gamedev?style=flat&logo=github) | Gamedev resources: assets, tools, engines, tutorials |
+| [madjin/awesome-cc0](https://github.com/madjin/awesome-cc0) | ![stars](https://img.shields.io/github/stars/madjin/awesome-cc0?style=flat&logo=github) | Dedicated to CC0 (public domain) assets |
+| [HotpotDesign/Game-Assets-And-Resources](https://github.com/HotpotDesign/Game-Assets-And-Resources) | ![stars](https://img.shields.io/github/stars/HotpotDesign/Game-Assets-And-Resources?style=flat&logo=github) | 150+ asset sites (free + paid) |
+| [teamgravitydev/gamedev-free-resources](https://github.com/teamgravitydev/gamedev-free-resources) | ![stars](https://img.shields.io/github/stars/teamgravitydev/gamedev-free-resources?style=flat&logo=github) | Completely free 2D/3D/audio assets |
+| [ahnerd/creative-commons-game-assets-collection](https://github.com/ahnerd/creative-commons-game-assets-collection) | ![stars](https://img.shields.io/github/stars/ahnerd/creative-commons-game-assets-collection?style=flat&logo=github) | Creative Commons asset site collection |
+| [butStill/UnityResourceMegaList](https://github.com/butStill/UnityResourceMegaList) | ![stars](https://img.shields.io/github/stars/butStill/UnityResourceMegaList?style=flat&logo=github) | Unity-focused free resource mega list |
 
 ---
 
@@ -47,20 +48,20 @@ Projects that let AI agents (Claude Code / Cursor / Codex, etc.) search or gener
 
 ### Search / Index
 
-| Project | Type | Description |
-|---------|------|-------------|
-| [sudoriaa/game-asset-finder-mcp](https://github.com/sudoriaa/game-asset-finder-mcp) | MCP | ⭐ Search-first MCP aggregating multiple public asset sources + local libraries, with keyword expansion and license labeling |
-| [zhsj0089944/roblox-free-assets.skill](https://github.com/zhsj0089944/roblox-free-assets.skill) | Skill | Local index of 4,176+ free commercial-use icons; search → download → convert pipeline |
+| Project | ⭐ Stars | Type | Description |
+|---------|:---:|------|-------------|
+| [sudoriaa/game-asset-finder-mcp](https://github.com/sudoriaa/game-asset-finder-mcp) | ![stars](https://img.shields.io/github/stars/sudoriaa/game-asset-finder-mcp?style=flat&logo=github) | MCP | ⭐ Search-first MCP aggregating multiple public asset sources + local libraries, with keyword expansion and license labeling |
+| [zhsj0089944/roblox-free-assets.skill](https://github.com/zhsj0089944/roblox-free-assets.skill) | ![stars](https://img.shields.io/github/stars/zhsj0089944/roblox-free-assets.skill?style=flat&logo=github) | Skill | Local index of 4,176+ free commercial-use icons; search → download → convert pipeline |
 
 ### AI Generation
 
-| Project | Type | Description |
-|---------|------|-------------|
-| [lightblink/cocos-asset-forge-mcp](https://github.com/lightblink/cocos-asset-forge-mcp) | MCP | For Cocos Creator: generate sprites, sprite sheets, tilesets, UI, SFX with auto engine-ready processing |
-| [Flux159/mcp-game-asset-gen](https://github.com/Flux159/mcp-game-asset-gen) | MCP | Character sheets, pixel art (transparent bg), textures, image-to-3D (GLB) |
-| [Ludo-AI/ludo-mcp](https://github.com/Ludo-AI/ludo-mcp) | MCP | Commercial API: sprites, 3D models, rigging/animation, SFX, music, voice (API key required) |
-| [ybuild-ai/ai-game-art-pipeline-skill](https://github.com/ybuild-ai/ai-game-art-pipeline-skill) | Skill | Teaches agents to turn AI images/videos into runtime-ready assets (background removal, frame extraction, QA) |
-| [chongdashu/ai-game-spritesheets](https://github.com/chongdashu/ai-game-spritesheets) | Pipeline | Prompt pipeline for consistent character spritesheets/walk cycles with GPT Image + Seedance |
+| Project | ⭐ Stars | Type | Description |
+|---------|:---:|------|-------------|
+| [lightblink/cocos-asset-forge-mcp](https://github.com/lightblink/cocos-asset-forge-mcp) | ![stars](https://img.shields.io/github/stars/lightblink/cocos-asset-forge-mcp?style=flat&logo=github) | MCP | For Cocos Creator: generate sprites, sprite sheets, tilesets, UI, SFX with auto engine-ready processing |
+| [Flux159/mcp-game-asset-gen](https://github.com/Flux159/mcp-game-asset-gen) | ![stars](https://img.shields.io/github/stars/Flux159/mcp-game-asset-gen?style=flat&logo=github) | MCP | Character sheets, pixel art (transparent bg), textures, image-to-3D (GLB) |
+| [Ludo-AI/ludo-mcp](https://github.com/Ludo-AI/ludo-mcp) | ![stars](https://img.shields.io/github/stars/Ludo-AI/ludo-mcp?style=flat&logo=github) | MCP | Commercial API: sprites, 3D models, rigging/animation, SFX, music, voice (API key required) |
+| [ybuild-ai/ai-game-art-pipeline-skill](https://github.com/ybuild-ai/ai-game-art-pipeline-skill) | ![stars](https://img.shields.io/github/stars/ybuild-ai/ai-game-art-pipeline-skill?style=flat&logo=github) | Skill | Teaches agents to turn AI images/videos into runtime-ready assets (background removal, frame extraction, QA) |
+| [chongdashu/ai-game-spritesheets](https://github.com/chongdashu/ai-game-spritesheets) | ![stars](https://img.shields.io/github/stars/chongdashu/ai-game-spritesheets?style=flat&logo=github) | Pipeline | Prompt pipeline for consistent character spritesheets/walk cycles with GPT Image + Seedance |
 
 > ⚠️ Copyright of AI-generated assets varies by platform — check the provider's terms before commercial use.
 
