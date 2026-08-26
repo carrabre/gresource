@@ -1,5 +1,10 @@
 # 🎮 GResource — 免费游戏素材索引
 
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/wanzaixiaoxin/gresource/pulls)
+
+**中文** | [English](README.en.md)
+
 收集互联网上**免费**的游戏开发素材资源，涵盖图片、精灵、3D 模型、贴图、音频、字体、UI 等。
 
 > ⚠️ **许可提示**：使用前请务必确认每个素材的许可协议。优先选择 **CC0**（公共领域，可商用、无需署名）的素材。
